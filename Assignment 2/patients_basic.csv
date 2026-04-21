@@ -1,0 +1,5 @@
+Patient_ID,Name,Age,Gender,Smoker,BMI,Blood_Pressure
+101,John Doe,34,Male,False,22.4,120
+102,Jane Smith,45,Female,True,30.1,140
+103,Jim Brown,29,Male,True,25.7,135
+104,Emily White,50,Female,False,18.9,110
